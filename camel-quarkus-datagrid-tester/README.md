@@ -23,8 +23,8 @@ The following REST endpoints are exposed:
 
 ## Prerequisites
 
-- Apache Maven 3.9.9
-- JDK 21 installed with `JAVA_HOME` configured appropriately
+- Apache Maven 3.9.9+
+- JDK 25 installed with `JAVA_HOME` configured appropriately
 - A running [_Red Hat OpenShift 4_](https://access.redhat.com/documentation/en-us/openshift_container_platform) cluster
 - A running [_Red Hat Data Grid v8.5_](https://docs.redhat.com/en/documentation/red_hat_data_grid/8.5) cluster. 
     >_**NOTE**_: The [`config/datagrid`](./config/datagrid) folder contains OpenShift _Cache Custom Resources_ to be created. For instance, the following command line would create the `fruits-legumes-replicated-cache` and `idempotency-replicated-cache` replicated caches if the _Red Hat Data Grid_ cluster is deployed in the `datagrid-cluster` namespace: `oc -n datagrid-cluster apply -f ./config/datagrid`

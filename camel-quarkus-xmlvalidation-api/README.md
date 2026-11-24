@@ -10,8 +10,8 @@ It exposes the following RESTful service endpoints using **Apache Camel REST DSL
 - `/observe/metrics` _on a separate management interface (port **9876**)_ : the _Camel Quarkus Micrometer_ metrics in prometheus format.
 
 ## Prerequisites
-- JDK 21 installed with `JAVA_HOME` configured appropriately
-- Apache Maven 3.9.9
+- JDK 25 installed with `JAVA_HOME` configured appropriately
+- Apache Maven 3.9.9+
 - **OPTIONAL**: [**Jaeger**](https://www.jaegertracing.io/), a distributed tracing system for observability ([_open tracing_](https://opentracing.io/)).  :bulb: A simple way of starting a Jaeger tracing server is with `docker` or `podman`:
     1. Start the Jaeger tracing server:
         ```shell

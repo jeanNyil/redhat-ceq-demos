@@ -14,8 +14,8 @@ It exposes the following RESTful service endpoints using **Apache Camel REST DSL
 Moreover, this project leverages the [**Quarkus Kubernetes-Config** extension](https://quarkus.io/guides/kubernetes-config) to customize the run-time AMQP broker connection parameters according to your OpenShift environment. In the **prod** profile, the extension loads the `camel-quarkus-rhoam-webhook-handler-api-config` ConfigMap and `camel-quarkus-rhoam-webhook-handler-api-secret` Secret defined in [`src/main/kubernetes/openshift.yml`](./src/main/kubernetes/openshift.yml). Replace the Secret’s `quarkus.qpid-jms.*` `<CHANGEME_*>` placeholders before deploying. See [Packaging and running the application on Red Hat OpenShift](#packaging-and-running-the-application-on-red-hat-openshift).
 
 ## Prerequisites
-- JDK 21 installed with `JAVA_HOME` configured appropriately
-- Apache Maven 3.9.9
+- JDK 25 installed with `JAVA_HOME` configured appropriately
+- Apache Maven 3.9.9+
 - An [**AMQP 1.0 protocol**](https://www.amqp.org/) compliant broker should be installed and running. [**Red Hat AMQ Broker v7.14.x on OpenShift**](https://docs.redhat.com/en/documentation/red_hat_amq_broker/7.14/html/deploying_amq_broker_on_openshift/index) with a TLS-secured AMQP acceptor has been used for testing.
 - **OPTIONAL**: [**Jaeger**](https://www.jaegertracing.io/), a distributed tracing system for observability ([_open tracing_](https://opentracing.io/)). :bulb: A simple way of starting a Jaeger tracing server is with `docker` or `podman`:
     1. Start the Jaeger tracing server:
