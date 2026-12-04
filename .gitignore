@@ -43,3 +43,4 @@ nb-configuration.xml
 
 # Camel JBang
 .camel-jbang/
+.gortex/
